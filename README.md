@@ -9,9 +9,6 @@ A web application for predicting personality traits using an Artificial Neural N
 - **Educational**: Helps users understand how AI models can be used for psychological predictions.
 - **Customizable**: Easily extendable for additional features or different datasets.
 
-## Demo
-
-_Screenshots or demo GIFs can be placed here._
 
 ## Installation
 
