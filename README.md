@@ -1,6 +1,6 @@
-# Personality Prediction ANN Webapp
+# Personality Prediction MLP-Based Webapp
 
-A web application for predicting personality traits using an Artificial Neural Network (ANN). This project leverages machine learning techniques to analyze user input and predict personality types, providing an interactive and educational experience for users interested in psychology and AI.
+A web application for predicting personality traits using a Feed Forward Neural Network (FFNN)/ MLP. This project leverages machine learning techniques to analyze user input and predict personality types, providing an interactive and educational experience for users interested in psychology and AI.
 
 ## Features
 
